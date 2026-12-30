@@ -1,4 +1,4 @@
-[![Byeolji](https://raw.githubusercontent.com/juan-hong/Byeolji/main/icon.png)](https://byeolji.app)
+[![Byeolji](https://byeolji.app/og.jpg)](https://byeolji.app)
 
 
 경북대학교 22학번 홍주안
